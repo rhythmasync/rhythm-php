@@ -1,0 +1,30 @@
+{
+    "name": "rhythmasync/rhythm-async",
+    "description": "Placeholder package - Rhythm workflow orchestration coming soon",
+    "type": "library",
+    "license": "MIT",
+    "version": "0.0.1",
+    "keywords": [
+        "workflow",
+        "orchestration",
+        "async",
+        "rhythm"
+    ],
+    "authors": [
+        {
+            "name": "Max North"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "RhythmAsync\\": "src/"
+        }
+    },
+    "homepage": "https://github.com/maxnorth/rhythm",
+    "support": {
+        "source": "https://github.com/maxnorth/rhythm"
+    }
+}
